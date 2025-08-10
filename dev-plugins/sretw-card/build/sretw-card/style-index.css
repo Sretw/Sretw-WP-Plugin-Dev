@@ -1,0 +1,42 @@
+/*!**************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/sretw-card/style.scss ***!
+  \**************************************************************************************************************************************************************************************************************************************************/
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+.wp-block-create-block-sretw-card, .wp-block-create-block-sretw-card-hover {
+  padding: 8px;
+  border-radius: var(--card-border-radius);
+  background-color: white;
+  box-shadow: var(--card-shadow-prop);
+  width: -moz-fit-content;
+  width: fit-content;
+  height: -moz-fit-content;
+  height: fit-content;
+}
+.wp-block-create-block-sretw-card .title, .wp-block-create-block-sretw-card-hover .title {
+  padding: 4px 4px 0px 4px;
+  margin-bottom: 2px;
+}
+.wp-block-create-block-sretw-card .subtitle, .wp-block-create-block-sretw-card-hover .subtitle {
+  padding: 0px 4px 0px 4px;
+  margin-bottom: 8px;
+}
+.wp-block-create-block-sretw-card .image-container, .wp-block-create-block-sretw-card-hover .image-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.wp-block-create-block-sretw-card-hover {
+  transition: all var(--card-enlarge-duration) ease-in-out;
+}
+.wp-block-create-block-sretw-card-hover:hover {
+  z-index: 1;
+  transform: scale(var(--card-enlarge-scale));
+}
+
+/*# sourceMappingURL=style-index.css.map*/
